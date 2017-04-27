@@ -11,7 +11,6 @@ applicationContext-mvc.xml|spring mvc配置
 applicationContext-quartz.xml|quartz 任务调度配置
 applicationContext-servlet.xml|spring servlet配置
 article.xml|article 查询sql语句
-build.xml|`暂时无实际意义`
 conf.properties|项目配置文件
 db.properties|数据库连接配置文件
 ehcache.xml|ehcache配置文件
