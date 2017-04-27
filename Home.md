@@ -54,3 +54,18 @@ authorizeURL=https://api.weibo.com/oauth2/authorize
 rmURL=https\://rm.api.weibo.com/2/
 sina_weibo_login_url=https\://api.weibo.com/oauth2/authorize?client_id\=xxxxxxx&redirect_uri\=http\://51so.info/pub/login.do&response_type\=code
 ```
+
+## db.properties
+```
+jdbc.blog.driverClassName=com.mysql.jdbc.Driver
+jdbc.blog.url=jdbc\:mysql\://ip\:端口/数据库名
+jdbc.blog.alias=别名
+jdbc.blog.username=帐号
+#是否显示执行的sql语句
+jdbc.blog.showsql=true
+#是否启用hibernate二级缓存
+hibernate.query.cache=false
+#java -cp druid-1.0.25.jar com.alibaba.druid.filter.config.ConfigTools 你的密码
+jdbc.blog.password=druid 生成后的加密字符串
+jdbc.blog.publickey=druid 生成后的加密字符串
+```
